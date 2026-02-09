@@ -1,0 +1,7 @@
+class Power {
+    public static void main(String[] args) {
+        int b=2,e=3,p=1;
+        for(int i=1;i<=e;i++) p*=b;
+        System.out.print(p);
+    }
+}
